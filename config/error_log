@@ -1,0 +1,12 @@
+[28-Jun-2025 17:18:09 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/shebtjxi/public_html/config/database.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/shebtjxi/public_html/config/database.php on line 16
+[28-Jun-2025 17:19:01 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/shebtjxi/public_html/config/mail.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/shebtjxi/public_html/config/mail.php on line 19
+[28-Jun-2025 17:19:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/shebtjxi/public_html/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/shebtjxi/public_html/config/services.php on line 18
